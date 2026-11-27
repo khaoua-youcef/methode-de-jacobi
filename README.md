@@ -46,6 +46,6 @@ Sous Windows avec MinGW, lancez le programme compilé ainsi :
 ```powershell
 gcc -o jacobi.exe jacobi.c -lm
 ./jacobi.exe
-```
+``
 
 Saisissez les valeurs demandées dans l’ordre des invites. La taille doit être au plus `20`, conformément à la capacité des tableaux déclarés dans le programme. La matrice doit avoir des coefficients diagonaux non nuls. Pour que la méthode converge, une condition suffisante courante est que la matrice soit strictement à diagonale dominante.

@@ -4,7 +4,7 @@
 #include <math.h>
 typedef struct {
 float vec[20] ; 
-
+// ddd
 }vecteur ;
 typedef struct {
 float mat[20][20];
